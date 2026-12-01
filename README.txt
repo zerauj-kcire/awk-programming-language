@@ -1,75 +1,75 @@
 
 
-2026-11-22 22:18                     CONTENTS                     Page 1
+2026-11-30 23:23                     CONTENTS                     Page 1
 
 
 EXAMPLES                                         EXERCISES                      
-examples/chapt-1/1.1/1/scores.awk                exercises/01-intro/01/filter.awk
+examples/chapt-1/1.1/1/scores.awk                exercises/01-INTRO/01/filter.awk
                                                                                 
-examples/chapt-1/1.1/2/unproductive.awk          exercises/01-intro/02/filter.awk
+examples/chapt-1/1.1/2/unproductive.awk          exercises/01-INTRO/02/filter.awk
                                                                                 
-examples/chapt-1/1.2/1/all-lines.awk             exercises/01-intro/03/column-filter.awk
+examples/chapt-1/1.2/1/all-lines.awk             exercises/01-INTRO/03/column-filter.awk
                                                                                 
-examples/chapt-1/1.2/2/not-money.awk             exercises/01-intro/04/filter-by-column-and-row.awk
+examples/chapt-1/1.2/2/not-money.awk             exercises/01-INTRO/04/filter-by-column-and-row.awk
                                                                                 
-examples/chapt-1/1.2/3/number-of-fields.awk      exercises/01-intro/05/sed-ing.awk
+examples/chapt-1/1.2/3/number-of-fields.awk      exercises/01-INTRO/05/sed-ing.awk
                                                                                 
-examples/chapt-1/1.2/4/number-lines.awk          exercises/01-intro/06/prod.awk 
-examples/chapt-1/1.2/5/fancy-printing.awk        exercises/01-intro/07/gramatic-corr.awk
+examples/chapt-1/1.2/4/number-lines.awk          exercises/01-INTRO/06/prod.awk 
+examples/chapt-1/1.2/5/fancy-printing.awk        exercises/01-INTRO/07/gramatic-corr.awk
                                                                                 
-examples/chapt-1/1.3/1/formated-out.awk          exercises/01-intro/08/hex-rep.awk
+examples/chapt-1/1.3/1/formated-out.awk          exercises/01-INTRO/08/hex-rep.awk
                                                                                 
-examples/chapt-1/1.3/2/another-nice.awk          exercises/02-regex/01/display.awk
+examples/chapt-1/1.3/2/another-nice.awk          exercises/02-REGEX/01/display.awk
                                                                                 
-examples/chapt-1/1.4/01/filtering.awk            exercises/02-regex/02/substitution.awk
+examples/chapt-1/1.4/01/filtering.awk            exercises/02-REGEX/02/substitution.awk
                                                                                 
-examples/chapt-1/1.4/02/finer-selection.awk      exercises/02-regex/03/replacing.awk
+examples/chapt-1/1.4/02/finer-selection.awk      exercises/02-REGEX/03/replacing.awk
                                                                                 
-examples/chapt-1/1.4/03/filtering-name.awk       exercises/02-regex/04/captian-ars-decoded.awk
+examples/chapt-1/1.4/03/filtering-name.awk       exercises/02-REGEX/04/captian-ars-decoded.awk
                                                                                 
-examples/chapt-1/1.4/04/combos.awk               exercises/02-regex/05/fives-to-two.awk
+examples/chapt-1/1.4/04/combos.awk               exercises/02-REGEX/05/fives-to-two.awk
                                                                                 
-examples/chapt-1/1.4/04/equivalence.awk          exercises/02-regex/06/compare.sh
+examples/chapt-1/1.4/04/equivalence.awk          exercises/02-REGEX/06/compare.sh
                                                                                 
-examples/chapt-1/1.4/05/validation.awk           exercises/02-regex/07/hidden-hands.awk
+examples/chapt-1/1.4/05/validation.awk           exercises/02-REGEX/07/hidden-hands.awk
                                                                                 
-examples/chapt-1/1.4/06/header.awk               exercises/02-regex/08/425-8.awk
-examples/chapt-1/1.5/01/hard-workers.awk         exercises/02-regex/09/ans-trivial.sh
+examples/chapt-1/1.4/06/header.awk               exercises/02-REGEX/08/425-8.awk
+examples/chapt-1/1.5/01/hard-workers.awk         exercises/02-REGEX/09/ans-trivial.sh
                                                                                 
-examples/chapt-1/1.5/02/average.awk              exercises/02-regex/10/selection.sh
+examples/chapt-1/1.5/02/average.awk              exercises/02-REGEX/10/selection.sh
                                                                                 
-examples/chapt-1/1.5/02/total.awk                exercises/02-regex/11/01-bubble-burster.awk
+examples/chapt-1/1.5/02/total.awk                exercises/02-REGEX/11/01-bubble-burster.awk
                                                                                 
-examples/chapt-1/1.5/03/best-employee.awk        exercises/02-regex/11/02-bubble-buster.awk
+examples/chapt-1/1.5/03/best-employee.awk        exercises/02-REGEX/11/02-bubble-buster.awk
                                                                                 
-examples/chapt-1/1.5/04/all-names.awk            exercises/02-regex/12/html2md.awk
+examples/chapt-1/1.5/04/all-names.awk            exercises/02-REGEX/12/html2md.awk
                                                                                 
-examples/chapt-1/1.5/05/last-line.awk            exercises/02-regex/13/filter.awk
+examples/chapt-1/1.5/05/last-line.awk            exercises/02-REGEX/13/filter.awk
                                                                                 
-examples/chapt-1/1.5/06/length.awk               exercises/02-regex/14/rep-42.awk
+examples/chapt-1/1.5/06/length.awk               exercises/02-REGEX/14/rep-42.awk
                                                                                 
-examples/chapt-1/1.5/07/counter.awk              exercises/02-regex/15/ar2X.awk 
-examples/chapt-1/1.6/1/exceptional-average.awk   exercises/02-regex/16/filtering.awk
+examples/chapt-1/1.5/07/counter.awk              exercises/02-REGEX/15/ar2X.awk 
+examples/chapt-1/1.6/1/exceptional-average.awk   exercises/02-REGEX/16/filtering.awk
                                                                                 
-examples/chapt-1/1.6/2/taxes.awk                 exercises/02-regex/17/another-filter.awk
+examples/chapt-1/1.6/2/taxes.awk                 exercises/02-REGEX/17/another-filter.awk
                                                                                 
-examples/chapt-1/1.6/3/taxes2.awk                exercises/02-regex/18/mathcing.awk
+examples/chapt-1/1.6/3/taxes2.awk                exercises/02-REGEX/18/mathcing.awk
                                                                                 
-examples/chapt-1/1.6/4/fizzbuzz.awk              exercises/02-regex/19/anothar-fancy-filtration.awk
+examples/chapt-1/1.6/4/fizzbuzz.awk              exercises/02-REGEX/19/anothar-fancy-filtration.awk
                                                                                 
-examples/chapt-1/1.7/1/tac.awk                   exercises/02-regex/20/semicolon.awk
+examples/chapt-1/1.7/1/tac.awk                   exercises/02-REGEX/20/semicolon.awk
                                                                                 
 
 
-2026-11-22 22:18                     CONTENTS                     Page 2
+2026-11-30 23:23                     CONTENTS                     Page 2
 
 
-examples/chapt-1/1.8/01/01-wc-l.awk              exercises/02-regex/21/fancy-replacing.awk
+examples/chapt-1/1.8/01/01-wc-l.awk              exercises/02-REGEX/21/fancy-replacing.awk
                                                                                 
-examples/chapt-1/1.8/02/02-first-lines.awk       exercises/02-regex/22/xtopar.awk
+examples/chapt-1/1.8/02/02-first-lines.awk       exercises/02-REGEX/22/xtopar.awk
                                                                                 
-examples/chapt-1/1.8/03/03-modulo-lines.awk      exercises/02-regex/23/anfil.awk
-examples/chapt-1/1.8/04/last-field.awk           exercises/02-regex/24/num-around-colon-del.awk
+examples/chapt-1/1.8/03/03-modulo-lines.awk      exercises/02-REGEX/23/anfil.awk
+examples/chapt-1/1.8/04/last-field.awk           exercises/02-REGEX/24/num-around-colon-del.awk
                                                                                 
 examples/chapt-1/1.8/05/tail-lf.awk              exercises/03-FS/01/parents.awk 
 examples/chapt-1/1.8/06/field-requirement.awk    exercises/03-FS/02/name-physics.awk
@@ -122,7 +122,7 @@ examples/chapt-3/02/fields-number.awk            exercises/04-RS/15/special-char
                                                                                 
 
 
-2026-11-22 22:18                     CONTENTS                     Page 3
+2026-11-30 23:23                     CONTENTS                     Page 3
 
 
 examples/chapt-3/02/infants.awk                  exercises/07-CONTROL-STRUCT/01/sign-changer.awk
@@ -134,5 +134,7 @@ examples/chapt-3/03/ages.report.awk              exercises/07-CONTROL-STRUCT/03/
 examples/chapt-3/03/gender.report.awk            exercises/07-CONTROL-STRUCT/04/sed-q.awk
                                                                                 
                                                  exercises/07-CONTROL-STRUCT/04/sed-Q.awk
+                                                                                
+                                                 exercises/07-CONTROL-STRUCT/06/founder.awk
                                                                                 
 
