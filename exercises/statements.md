@@ -1051,11 +1051,6 @@ not found
 
 # Built-in functions
 
->![info](../images/info.svg) Exercises will also include functions and features 
-not discussed in this chapter. Refer to [gawk manual: 
-Functions](https://www.gnu.org/software/gawk/manual/gawk.html#Functions) for 
-details.
-
 **1)** For the input file `scores.csv`, sort the rows in descending order based 
 on the values in the Physics column. Header should be retained as the first 
 line in the output.
