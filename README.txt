@@ -1,6 +1,6 @@
 
 
-2026-12-01 00:01                     CONTENTS                     Page 1
+2026-12-04 17:48                     CONTENTS                     Page 1
 
 
 EXAMPLES                                         EXERCISES                      
@@ -61,7 +61,7 @@ examples/chapt-1/1.7/1/tac.awk                   exercises/02-REGEX/20/semicolon
                                                                                 
 
 
-2026-12-01 00:01                     CONTENTS                     Page 2
+2026-12-04 17:48                     CONTENTS                     Page 2
 
 
 examples/chapt-1/1.8/01/01-wc-l.awk              exercises/02-REGEX/21/fancy-replacing.awk
@@ -122,7 +122,7 @@ examples/chapt-3/02/fields-number.awk            exercises/04-RS/15/special-char
                                                                                 
 
 
-2026-12-01 00:01                     CONTENTS                     Page 3
+2026-12-04 17:48                     CONTENTS                     Page 3
 
 
 examples/chapt-3/02/infants.awk                  exercises/07-CONTROL-STRUCT/01/sign-changer.awk
@@ -142,5 +142,19 @@ examples/chapt-3/03/gender.report.awk            exercises/07-CONTROL-STRUCT/04/
                                                  exercises/08-BUILTIN-FUNCT/02/macmahon.awk
                                                                                 
                                                  exercises/08-BUILTIN-FUNCT/02/ramanujan.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/03/mul-and-delete.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/04/adding-all-elements-same-col.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/05/idiot-variables.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/05/sol.sh
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/06/final-sol.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/06/first-try.awk
+                                                                                
+                                                 exercises/08-BUILTIN-FUNCT/07/spliter.awk
                                                                                 
 
