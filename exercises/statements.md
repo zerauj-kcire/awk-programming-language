@@ -1312,7 +1312,6 @@ each other).
 ```bash
 $ awk ##### add your solution here
 No doubt you like it too
-Much ado about nothing
 ```
 
 **3)** For the input file `sample.txt`, print the matching lines containing 
