@@ -26,6 +26,38 @@ main() {
    done
 }
 
+# SOLUTIONS BELOW    !!!!!!!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 solution_for_scenario_01() {
     echo '{print $2}' > ${TEST_DIR}/answer_01.awk
 }

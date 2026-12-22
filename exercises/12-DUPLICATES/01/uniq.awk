@@ -1,0 +1,2 @@
+!mycustomvector[tolower($0)]++
+
