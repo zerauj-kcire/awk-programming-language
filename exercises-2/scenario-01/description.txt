@@ -1,0 +1,8 @@
+Write an awk program (one-liner is also ok) that prints the
+second column from the testdata_1.txt file.
+
+Put your awk program into a file called answer_01.awk in the 
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_01.awk testdata_1.txt
