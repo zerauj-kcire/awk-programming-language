@@ -1,0 +1,2 @@
+Chapter 9.4 The for Statement (p75-p76)
+Chapter 10 Arrays in awk (p81-p88)

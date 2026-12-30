@@ -1,0 +1,10 @@
+Write an awk program (one-liner is also ok) that prints two 
+numbers: total amount of males, and total amount of females, from
+the file testdata_2.txt. Ensure the printed numbers are in the 
+order of total amount of males, and then total amount of females.
+
+Put your awk program into a file called answer_08.awk in the
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_08.awk testdata_2.txt

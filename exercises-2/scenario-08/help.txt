@@ -1,0 +1,6 @@
+Chapter 3.1 How Input is Split into Records (p21-p22)
+Chapter 5 Useful "One-liners" (p45)
+Chapter 8.3 Arithmetic Operators (p60-p61)
+Chapter 8.8 Increment Operators (p66-p67)
+Chapter 8.11 Conditional Expressions (p69-p70)
+Chapter 9.1 The if Statement (p73)
