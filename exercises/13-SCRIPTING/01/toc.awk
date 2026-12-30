@@ -12,5 +12,3 @@ insidecode % 2 == 0 && /^#/{
 	if (/^## /) printf("    ");
 	print "* [" name "](" secref stringappend ")";
 }
-
-
