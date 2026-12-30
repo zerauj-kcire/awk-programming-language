@@ -1,0 +1,1 @@
+/home/kcire/resarch/comp/gawk/exercises-2/data/testdata_6.txt

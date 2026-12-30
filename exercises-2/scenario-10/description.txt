@@ -1,0 +1,19 @@
+Write an awk program (one-liner is also ok) that prints rectangles
+with width, height and using the letter as defined by the
+definitions in the testdata_5.txt file.
+Every line is a rectangle definition, width height and which 
+character to use when printing the rectangle. 
+Thus 10 5 . means a 10 character wide, 5 character high rectangle
+made from . (dot). It would look like this
+
+		 ..........
+		 ..........
+		 ..........
+		 ..........
+		 ..........
+
+Put your awk program into a file called answer_10.awk in the
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_10.awk testdata_5.txt
