@@ -1,0 +1,8 @@
+Write an awk program (one-liner is also ok) that prints all
+entries which are males from the testdata_2.txt file.
+
+Put your awk program into a file called answer_03.awk in the 
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_03.awk testdata_2.txt

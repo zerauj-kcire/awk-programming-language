@@ -1,0 +1,9 @@
+Write an awk program (one-liner is also ok) that prints all
+employee entries, such that the employee is older than 42, 
+from the testdata_3.txt file.
+
+Put your awk program into a file called answer_04.awk in the 
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_04.awk testdata_3.txt
