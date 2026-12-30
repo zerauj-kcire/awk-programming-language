@@ -1,0 +1,4 @@
+Chapter 4.1 The print Statement (p35-p35)
+Chapter 4.2 Examples of print Statements (p35-p37)
+Chapter 4.5 Using printf Statements for
+            Fancier Printing (p38-p41)

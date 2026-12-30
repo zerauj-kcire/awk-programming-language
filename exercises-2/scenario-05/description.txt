@@ -1,0 +1,10 @@
+Write an awk program (one-liner is also ok) that prints all
+entries such that the person has been employed for more 
+than 3 year, is older than 40 and earns less than 21500 from
+the testdata_1.txt file.
+
+Put your awk program into a file called answer_05.awk in the 
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_05.awk testdata_1.txt
