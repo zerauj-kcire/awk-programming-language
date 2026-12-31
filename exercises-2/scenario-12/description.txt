@@ -1,0 +1,19 @@
+Write an awk program (one-liner is also ok) that produces a dot 
+matrix description of the ascii image in testdata_7.txt.
+A dot matrix description is a semicolon-delimited sequence of 
+coordinates [y x](;) which starts with a description of the image
+height and width. Thus, given the following input ascii image,
+  @
+@ @
+ @@
+3 3;1 3;2 1;2 3;3 2;3 3 would be the output from the awk program.
+The initial pair (3 3) describes the height and width of the image.
+
+An ascii image is defined as an rectangular matrix consisting of 
+@'s and spaces.
+
+Put your awk program into a file called answer_12.awk in the
+directory where you executed the scenario script.
+
+Your answer will be executed the following way by the system.
+             awk -f answer_12.awk testdata_7.txt
